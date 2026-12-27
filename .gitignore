@@ -1,0 +1,23 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+.qianyu_key
+.llm_env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend-app/node_modules/
+
+# OS & temporary artifacts
+.DS_Store
+*.log
+demo_frames/
+deliverables/
